@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me </title>
+  <style>
+    table{
+        border:2px solid black;
+        border-collapse: collapse;
+    }
+    th{
+        border:2px solid black;
+        padding:20px;
+        background-color: green;
+    }
+    td{
+        border: 2px solid black;
+        padding:10px;
+        background: #002b5b;
+        color:white;
+    }
+    table tr:hover td {
+        background-color: white;
+        color:black;
+        transition: ease 0.5s;
+    }
+    footer{
+        background-color: #002b5b;
+        color:white;
+        margin-bottom: 0;
+    }
+    footer p{
+        padding:20px;
+        text-align: center;
+
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Fekadu Tasie </h1>
+    <p><em> Student • Aspiring Software Engineer • pizza Lover)</em></p>
+  </header>
+
+  <!-- Main content -->
+  <main>
+    <!-- Profile section -->
+    <section id="profile">
+      <h2>Profile</h2>
+     
+      <p>
+        <img src="flow.WEBP" alt="myphoto" width="160" height="160">
+      </p>
+      <p><strong>Location:</strong> Addis Ababa, Ethiopia</p>
+      <p><strong> Study:</strong> Software Engineering</p>
+      <p><strong>Email:</strong> <a href="mailto:fekadutasie@gmail.com">fekadutasie@gmail.com</a></p>
+    </section>
+
+    <!-- About / Bio -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a dedicated software engineering student who enjoys building projects that solve real problems. 
+        I spend most of my time learning programming, improving my problem-solving skills,
+         and working on web development. What motivates me most is seeing my progress — every new 
+         concept I understand and every bug I fix makes me more confident. I am proud of my strong 
+         work ethic and the consistency I have built in learning to code.
+      </p>
+      <p>
+        I am a passionate software engineering student who loves building small web projects to solve
+        everyday problems. I enjoy learning new programming languages and contributing to group projects.
+      </p>
+    </section>
+
+    <!-- Skills (unordered list) -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Programming:i have learn about 50% of C++, CSS, HTML</li>
+        
+        <li>Soft skills: Teamwork, Communication, Problem solving</li>
+      </ul>
+    </section>
+
+    <!-- Education and Experience (using a simple table) -->
+    <section id="edu-exp">
+      <h2>Education & Experience</h2>
+      <table>
+        <caption>Quick timeline</caption>
+        
+          <tr>
+            <th>Year</th>
+            <th>What</th>
+            <th>Where</th>
+          </tr>
+        
+        
+          <tr>
+            <td>2025 - Present</td>
+            <td>Undergraduate — Software Engineering</td>
+            <td>Addis Ababa Science and Technology University (AASTU)</td>
+          </tr>
+          <tr>
+            <td>2024</td>
+            <td>undergradute- Freshman Enginnering</td>
+            <td>Addis Ababa Science and Technology University (AASTU)</td>
+          </tr>
+        
+      </table>
+    </section>
+
+    
+
+    <!-- Hobbies / Interests -->
+    <section id="interests">
+      <h2>Hobbies & Interests</h2>
+      <p>I enjoy:</p>
+      <ol>
+        <li>Coding and building small apps</li>
+        <li>Reading about technology and politics</li>
+        <li>study and know new concepts</li>
+        <li>Spending time with family and friends</li>
+      </ol>
+    </section>
+
+    <!-- Contact / Footer -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>If you'd like to reach out, email me at <a href="mailto:fekadutasie@gmail.com">fekadutasie@gmail.com</a>
+      or connect on GitHub at <a href="https://github.com/YOUR_GITHUB">fekadutasie-dotcom</a> </p>
+    </section>
+
+  </main>
+
+  
+    <p>Last updated: <!-- You can manually update this date --> December 9, 2025</p>
+     <footer>    <p>&copy; Fekadu Tasie</p>
+  </footer>
+
+</body>
+</html>
